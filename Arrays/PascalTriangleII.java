@@ -1,3 +1,5 @@
+package Arrays;
+
 public class PascalTriangleII {
     // Find the rth row of Pascal's Triangle
     // Time Complexity: O(r), Space Complexity: O(r)

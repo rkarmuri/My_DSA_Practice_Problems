@@ -1,7 +1,9 @@
-package Trees;
+package Trees.BinarySearchTree;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class KthLargestAndSmallest {
     private int cnt1 = 0, cnt2 = 0, largest = 0, smallest = 0;

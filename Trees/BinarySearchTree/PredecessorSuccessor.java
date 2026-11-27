@@ -1,7 +1,9 @@
-package Trees;
+package Trees.BinarySearchTree;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class PredecessorSuccessor {
     List<Integer> succPredBST(Node root, int key) {

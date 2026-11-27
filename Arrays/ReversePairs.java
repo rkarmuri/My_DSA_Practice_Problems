@@ -1,3 +1,5 @@
+package Arrays;
+
 public class ReversePairs {
     public int reversePairs(int[] nums){
         if (nums == null || nums.length == 0) {

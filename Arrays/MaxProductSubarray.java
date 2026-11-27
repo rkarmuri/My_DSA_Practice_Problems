@@ -1,3 +1,5 @@
+package Arrays;
+
 public class MaxProductSubarray {
     public static int maxProduct(int[] nums){
         // Time Complexity: O(n), Space Complexity: O(1)

@@ -1,3 +1,5 @@
+package Arrays;
+
 public class FindMissingRepeatingNos {
     public static String findMissingRepeatingNumbers(int[] arr){
         long n = arr.length;

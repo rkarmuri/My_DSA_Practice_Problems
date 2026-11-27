@@ -1,3 +1,5 @@
+package Strings;
+
 public class ValidParantheses {
     public boolean isValid(String s) {
         // Time Complexity: O(n)

@@ -1,3 +1,5 @@
+package BinarySearch.Java.LogicBuilding;
+
 public class SearchRotatedSortedArrayI {
     public int search(int[] nums, int k) {
        int low = 0, high = nums.length - 1;

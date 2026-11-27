@@ -1,3 +1,5 @@
+package Arrays;
+
 public class KadanesAlgorithm {
     // Time Complexity: O(N), Space Complexity: O(1)
     public int maxSubArray(int[] nums) {

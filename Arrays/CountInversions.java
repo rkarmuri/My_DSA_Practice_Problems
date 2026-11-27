@@ -1,3 +1,5 @@
+package Arrays;
+
 public class CountInversions {
     public static int mergeSort(int[] arr, int low, int high) {
         // Recursion base case

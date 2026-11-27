@@ -1,5 +1,6 @@
-package Trees;
+package Trees.BinarySearchTree;
 
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class InsertNode {
     public static Node insertBSTNode(Node root, int val){

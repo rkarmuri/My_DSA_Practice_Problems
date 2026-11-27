@@ -1,6 +1,8 @@
-package Trees;
+package Trees.BinarySearchTree;
 
 import java.util.Stack;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 class BSTIterator{
     private Stack<Node> st;

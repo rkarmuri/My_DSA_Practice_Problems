@@ -1,3 +1,5 @@
+package BinarySearch.Java.LogicBuilding;
+
 class FirstAndLastOccurrence {
     public int[] searchRange(int[] nums, int target) {
         int first = -1, last = -1;

@@ -1,3 +1,5 @@
+package Arrays;
+
 public class DiagonalTraverse {
     public int[] findDiagonalOrder(int[][] matrix) {
         // Time Complexity: O(m * n), Space Complexity: O(1) excluding output array

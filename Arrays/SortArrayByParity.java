@@ -1,3 +1,5 @@
+package Arrays;
+
 public class SortArrayByParity {
     public int[] sortArrayByParity(int[] nums) {
         // Time Complexity: O(n), Space Complexity: O(1)

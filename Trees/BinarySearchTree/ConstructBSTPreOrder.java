@@ -1,4 +1,6 @@
-package Trees;
+package Trees.BinarySearchTree;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class ConstructBSTPreOrder {
     private int index = 0;

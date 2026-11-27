@@ -1,4 +1,6 @@
-package Trees;
+package Trees.BinarySearchTree;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class LCA {
     public Node lowestCommonAncestor(Node root, int p, int q) {

@@ -1,8 +1,18 @@
-package Trees;
+package Trees.BinarySearchTree;
 
 import java.util.Stack;
 
 public class BSTIteratorI {
+    public static class Node {
+        int data;
+        Node left;
+        Node right;
+
+        public Node(int data) {
+            this.data = data;
+        }
+    }
+
     private Stack<Node> st = new Stack<>();
     public BSTIteratorI(Node root) {
         pushAll(root);

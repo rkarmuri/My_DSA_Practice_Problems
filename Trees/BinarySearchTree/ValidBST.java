@@ -1,4 +1,6 @@
-package Trees;
+package Trees.BinarySearchTree;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class ValidBST{
     // Intution: We need to check if the left and right trees are within the range

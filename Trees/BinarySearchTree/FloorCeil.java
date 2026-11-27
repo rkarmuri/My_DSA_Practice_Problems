@@ -1,7 +1,9 @@
-package Trees;
+package Trees.BinarySearchTree;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class FloorCeil {
     public List<Integer> floorCeilOfBST(Node root, int key) {

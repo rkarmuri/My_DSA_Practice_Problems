@@ -1,3 +1,5 @@
+package Strings;
+
 public class RemoveAllAdjacentDups {
     public String removeDuplicates(String s){
         // Time Complexity: O(n), Space Complexity: O(n)

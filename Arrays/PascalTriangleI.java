@@ -1,3 +1,5 @@
+package Arrays;
+
 public class PascalTriangleI {
     // Find the rth row and cth column value in Pascal's Triangle
     // Time Complexity: O(r), Space Complexity: O(1)

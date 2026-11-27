@@ -1,3 +1,5 @@
+package Strings;
+
 public class FindMatchingStrings {
     public static String checkMatchingStrings(String S1, String S2, String R){
         // Time Complexity: O(n), Space Complexity: O(1)

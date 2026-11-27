@@ -1,6 +1,8 @@
-package Trees;
+package Trees.BinaryTree.ConstructionBT;
 
 import java.util.HashMap;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class ConstructBTPreIn {
     // Time Complexity: O(n), Space Complexity: O(n)

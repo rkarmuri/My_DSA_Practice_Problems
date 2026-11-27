@@ -1,4 +1,6 @@
-package Trees;
+package Trees.BinarySearchTree;
+
+import Trees.BinarySearchTree.BSTIteratorI.Node;
 
 public class SwapNodes {
     private Node prev = null, first = null, middle = null, last = null;

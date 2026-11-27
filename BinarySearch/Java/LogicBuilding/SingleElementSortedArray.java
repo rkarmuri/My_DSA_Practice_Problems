@@ -1,3 +1,5 @@
+package BinarySearch.Java.LogicBuilding;
+
 public class SingleElementSortedArray {
     public int singleNonDuplicate(int[] nums) {
         int n = nums.length, low = 1, high = nums.length - 2;
